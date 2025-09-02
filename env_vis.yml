@@ -1,0 +1,9 @@
+name: clases_vis_env2
+channels:
+  - defaults
+dependencies:
+  - python=3.11.5
+  - pandas
+  - jupyter
+  - conda-forge::altair
+prefix: C:\Users\playo\anaconda3\envs\clases_vis_env
